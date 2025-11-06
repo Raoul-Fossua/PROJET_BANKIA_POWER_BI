@@ -1,0 +1,5 @@
+ID_TypeTransaction,Type_Transaction
+1,Dépôt
+2,Paiement_CB
+3,Retrait
+4,Virement

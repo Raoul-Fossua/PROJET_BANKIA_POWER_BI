@@ -1,0 +1,7 @@
+ID_Produit,Nom_Produit,Catégorie,Taux_Intérêt,Frais_Gestion
+1,Compte Courant,Compte,0.0,18.57
+2,Compte Epargne,Compte,0.0,15.29
+3,Crédit Immo,Crédit,5.71,0.0
+4,Crédit Auto,Crédit,4.07,0.0
+5,Carte Gold,Carte,0.0,28.91
+6,Carte Classic,Carte,0.0,41.38
